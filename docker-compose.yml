@@ -1,0 +1,9 @@
+services:
+  helpdesk-database:
+    image: postgres:17
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: helpdesk
+      POSTGRES_USER: helpdesk_user
+      POSTGRES_PASSWORD: RadikalRacoon99
